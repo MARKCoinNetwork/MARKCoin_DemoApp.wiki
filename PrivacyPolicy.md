@@ -1,4 +1,4 @@
-This privacy policy governs your use of the software application MARKCoin Wallet (Demo Version) (“Application”) for mobile devices that was created by MARKNetwork. The Application provides functionalities for receiving, sending and storing Demo-MARKCoins.
+This privacy policy governs your use of the software application MARKCoin Wallet (Demo Version) (“Application”) for mobile devices that was created by MARKNetwork. The Application provides functionalities for receiving, sending and storing Demo-MARKCoin.
 
 The application does not collect nor share any personal information.
 
